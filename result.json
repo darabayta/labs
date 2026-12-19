@@ -1,0 +1,39 @@
+{
+    "status_counts": {
+        "Delivered": 11,
+        "Canceled": 3,
+        "Shipped": 2,
+        "Refunded": 2,
+        "Pending": 2
+    },
+    "revenue_by_city": {
+        "Berlin": 766.0,
+        "London": 495.0,
+        "Lisbon": 426.5,
+        "Vienna": 355.5,
+        "Amsterdam": 255.0,
+        "Prague": 110.5
+    },
+    "most_popular_product": {
+        "product": "Wireless Mouse",
+        "category": "Accessories",
+        "total_quantity": 7
+    },
+    "top_3_customers": [
+        {
+            "customer_name": "Burt",
+            "city": "Berlin",
+            "total": 766.0
+        },
+        {
+            "customer_name": "Shelby",
+            "city": "London",
+            "total": 495.0
+        },
+        {
+            "customer_name": "Marty",
+            "city": "Lisbon",
+            "total": 305.0
+        }
+    ]
+}

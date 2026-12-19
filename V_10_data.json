@@ -1,0 +1,233 @@
+[
+    {
+        "order_id": "ORD-7001",
+        "customer_name": "Burt",
+        "order_date": "01.11.2026",
+        "status": "Delivered",
+        "shipping_method": "Standard",
+        "city": "Berlin",
+        "items": [
+            {"product": "Wireless Mouse", "category": "Accessories", "quantity": 2, "unit_price": 25.50},
+            {"product": "USB-C Hub", "category": "Electronics", "quantity": 1, "unit_price": 45.00}
+        ]
+    },
+    {
+        "order_id": "ORD-7002",
+        "customer_name": "Shelby",
+        "order_date": "02.11.2026",
+        "status": "Delivered",
+        "shipping_method": "Express",
+        "city": "London",
+        "items": [
+            {"product": "4K Monitor", "category": "Electronics", "quantity": 1, "unit_price": 320.00},
+            {"product": "Laptop Stand", "category": "Office Furniture", "quantity": 1, "unit_price": 55.00}
+        ]
+    },
+    {
+        "order_id": "ORD-7003",
+        "customer_name": "Donn",
+        "order_date": "03.11.2026",
+        "status": "Canceled",
+        "shipping_method": "Standard",
+        "city": "Berlin",
+        "items": [
+            {"product": "Mechanical Keyboard", "category": "Electronics", "quantity": 1, "unit_price": 120.00}
+        ]
+    },
+    {
+        "order_id": "ORD-7004",
+        "customer_name": "Kay",
+        "order_date": "04.11.2026",
+        "status": "Shipped",
+        "shipping_method": "Express",
+        "city": "Amsterdam",
+        "items": [
+            {"product": "Webcam HD", "category": "Electronics", "quantity": 1, "unit_price": 85.00},
+            {"product": "Noise-Canceling Headphones", "category": "Electronics", "quantity": 1, "unit_price": 210.00}
+        ]
+    },
+    {
+        "order_id": "ORD-7005",
+        "customer_name": "Marty",
+        "order_date": "05.11.2026",
+        "status": "Delivered",
+        "shipping_method": "Standard",
+        "city": "Lisbon",
+        "items": [
+            {"product": "Gaming Chair", "category": "Office Furniture", "quantity": 1, "unit_price": 250.00},
+            {"product": "Laptop Stand", "category": "Office Furniture", "quantity": 1, "unit_price": 55.00}
+        ]
+    },
+    {
+        "order_id": "ORD-7006",
+        "customer_name": "Eura",
+        "order_date": "06.11.2026",
+        "status": "Refunded",
+        "shipping_method": "Express",
+        "city": "London",
+        "items": [
+            {"product": "Wireless Mouse", "category": "Accessories", "quantity": 1, "unit_price": 25.50}
+        ]
+    },
+    {
+        "order_id": "ORD-7007",
+        "customer_name": "Jere",
+        "order_date": "07.11.2026",
+        "status": "Pending",
+        "shipping_method": "Standard",
+        "city": "Prague",
+        "items": [
+            {"product": "USB-C Hub", "category": "Electronics", "quantity": 2, "unit_price": 45.00}
+        ]
+    },
+    {
+        "order_id": "ORD-7008",
+        "customer_name": "Burt",
+        "order_date": "08.11.2026",
+        "status": "Delivered",
+        "shipping_method": "Express",
+        "city": "Berlin",
+        "items": [
+            {"product": "Noise-Canceling Headphones", "category": "Electronics", "quantity": 1, "unit_price": 210.00},
+            {"product": "Webcam HD", "category": "Electronics", "quantity": 1, "unit_price": 85.00}
+        ]
+    },
+    {
+        "order_id": "ORD-7009",
+        "customer_name": "Lincoln",
+        "order_date": "09.11.2026",
+        "status": "Delivered",
+        "shipping_method": "Standard",
+        "city": "Vienna",
+        "items": [
+            {"product": "Mechanical Keyboard", "category": "Electronics", "quantity": 1, "unit_price": 120.00},
+            {"product": "Wireless Mouse", "category": "Accessories", "quantity": 1, "unit_price": 25.50}
+        ]
+    },
+    {
+        "order_id": "ORD-7010",
+        "customer_name": "Dollie",
+        "order_date": "10.11.2026",
+        "status": "Canceled",
+        "shipping_method": "Express",
+        "city": "Amsterdam",
+        "items": [
+            {"product": "4K Monitor", "category": "Electronics", "quantity": 1, "unit_price": 320.00}
+        ]
+    },
+    {
+        "order_id": "ORD-7011",
+        "customer_name": "Ronnie",
+        "order_date": "11.11.2026",
+        "status": "Delivered",
+        "shipping_method": "Standard",
+        "city": "Lisbon",
+        "items": [
+            {"product": "USB-C Hub", "category": "Electronics", "quantity": 1, "unit_price": 45.00},
+            {"product": "Wireless Mouse", "category": "Accessories", "quantity": 3, "unit_price": 25.50}
+        ]
+    },
+    {
+        "order_id": "ORD-7012",
+        "customer_name": "Emile",
+        "order_date": "12.11.2026",
+        "status": "Shipped",
+        "shipping_method": "Express",
+        "city": "Prague",
+        "items": [
+            {"product": "Gaming Chair", "category": "Office Furniture", "quantity": 1, "unit_price": 250.00}
+        ]
+    },
+    {
+        "order_id": "ORD-7013",
+        "customer_name": "Shelby",
+        "order_date": "13.11.2026",
+        "status": "Delivered",
+        "shipping_method": "Standard",
+        "city": "London",
+        "items": [
+            {"product": "Mechanical Keyboard", "category": "Electronics", "quantity": 1, "unit_price": 120.00}
+        ]
+    },
+    {
+        "order_id": "ORD-7014",
+        "customer_name": "Dania",
+        "order_date": "14.11.2026",
+        "status": "Refunded",
+        "shipping_method": "Standard",
+        "city": "Berlin",
+        "items": [
+            {"product": "Webcam HD", "category": "Electronics", "quantity": 1, "unit_price": 85.00}
+        ]
+    },
+    {
+        "order_id": "ORD-7015",
+        "customer_name": "Kay",
+        "order_date": "15.11.2026",
+        "status": "Delivered",
+        "shipping_method": "Express",
+        "city": "Amsterdam",
+        "items": [
+            {"product": "Noise-Canceling Headphones", "category": "Electronics", "quantity": 1, "unit_price": 210.00},
+            {"product": "USB-C Hub", "category": "Electronics", "quantity": 1, "unit_price": 45.00}
+        ]
+    },
+    {
+        "order_id": "ORD-7016",
+        "customer_name": "Burt",
+        "order_date": "16.11.2026",
+        "status": "Delivered",
+        "shipping_method": "Standard",
+        "city": "Berlin",
+        "items": [
+            {"product": "4K Monitor", "category": "Electronics", "quantity": 1, "unit_price": 320.00},
+            {"product": "Laptop Stand", "category": "Office Furniture", "quantity": 1, "unit_price": 55.00}
+        ]
+    },
+    {
+        "order_id": "ORD-7017",
+        "customer_name": "Marty",
+        "order_date": "17.11.2026",
+        "status": "Canceled",
+        "shipping_method": "Standard",
+        "city": "Lisbon",
+        "items": [
+            {"product": "Wireless Mouse", "category": "Accessories", "quantity": 2, "unit_price": 25.50}
+        ]
+    },
+    {
+        "order_id": "ORD-7018",
+        "customer_name": "Agustin",
+        "order_date": "18.11.2026",
+        "status": "Delivered",
+        "shipping_method": "Express",
+        "city": "Vienna",
+        "items": [
+            {"product": "Mechanical Keyboard", "category": "Electronics", "quantity": 1, "unit_price": 120.00},
+            {"product": "USB-C Hub", "category": "Electronics", "quantity": 2, "unit_price": 45.00}
+        ]
+    },
+    {
+        "order_id": "ORD-7019",
+        "customer_name": "Michel",
+        "order_date": "19.11.2026",
+        "status": "Pending",
+        "shipping_method": "Standard",
+        "city": "London",
+        "items": [
+            {"product": "Gaming Chair", "category": "Office Furniture", "quantity": 1, "unit_price": 250.00}
+        ]
+    },
+    {
+        "order_id": "ORD-7020",
+        "customer_name": "Reuben",
+        "order_date": "20.11.2026",
+        "status": "Delivered",
+        "shipping_method": "Standard",
+        "city": "Prague",
+        "items": [
+            {"product": "Webcam HD", "category": "Electronics", "quantity": 1, "unit_price": 85.00},
+            {"product": "Wireless Mouse", "category": "Accessories", "quantity": 1, "unit_price": 25.50}
+        ]
+    }
+]
